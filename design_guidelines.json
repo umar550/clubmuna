@@ -1,0 +1,67 @@
+{
+  "project_name": "MUNA CLUB E-Commerce Storefront",
+  "version": "1.0.0",
+  "description": "High-end contemporary western clothing & streetwear for Gen Z and young millennials combining luxury fashion editorial aesthetics with modern streetwear culture.",
+  "theme": {
+    "archetype": "LUXURY & STREETWEAR EDITORIAL",
+    "mode": "dark-first modern contrast with rich monochrome and subtle off-white",
+    "primary_color": "#0A0A0A",
+    "accent_color": "#FF3B30",
+    "neutral_shades": {
+      "void": "#050505",
+      "charcoal": "#121212",
+      "soft_grey": "#1E1E1E",
+      "muted": "#888888",
+      "off_white": "#F4F4F4",
+      "pure_white": "#FFFFFF"
+    },
+    "forbidden_colors": ["#7351B7", "#1B93A4"]
+  },
+  "typography": {
+    "headings": {
+      "font_family": "Cabinet Grotesk, Syne, sans-serif",
+      "weight": "800",
+      "letter_spacing": "tracking-tighter",
+      "max_size": "text-4xl sm:text-5xl lg:text-6xl"
+    },
+    "body": {
+      "font_family": "Inter, Plus Jakarta Sans, sans-serif",
+      "weight": "400",
+      "sizes": {
+        "body": "text-base",
+        "small": "text-sm",
+        "tiny": "text-xs uppercase tracking-widest"
+      }
+    }
+  },
+  "component_path": "/app/frontend/src/components",
+  "layouts": {
+    "grid_strategy": "Asymmetric Bento and editorial CSS grids with generous spacing (gap-8 to gap-12)",
+    "sticky_navigation": true,
+    "header_blur": "backdrop-blur-xl bg-black/80 border-b border-white/10"
+  },
+  "motion": {
+    "transitions": "transition-all duration-300 ease-out",
+    "hover_effects": "hover:scale-[1.02] active:scale-[0.98]",
+    "page_transitions": "fade-in cinematic entrance"
+  },
+  "accessibility": {
+    "contrast_ratio": "WCAG AA minimum 4.5:1 for body, 3:1 for large text and interactive elements",
+    "data_testid_rule": "ALL interactive and key informational elements MUST include data-testid attributes (e.g. data-testid=\"product-card-1\")"
+  },
+  "image_urls": {
+    "hero_banner": "https://images.unsplash.com/photo-1612029938221-a01e8c947edb?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzV8MHwxfHNlYXJjaHwyfHxzdHJlZXR3ZWFyJTIwZmFzaGlvbiUyMGxvb2tib29rJTIwbW9kZWwlMjB1cmJhbnxlbnwwfHx8fDE3ODU2NDc2MDZ8MA&ixlib=rb-4.1.0&q=85",
+    "streetwear_model_1": "https://images.pexels.com/photos/38714999/pexels-photo-38714999.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "oversized_hoodie": "https://images.unsplash.com/photo-1601063476271-a159c71ab0b3?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2MzR8MHwxfHNlYXJjaHwzfHxlZGl0b3JpYWwlMjBzdHJlZXR3ZWFyJTIwb3ZlcnNpemVkJTIwaG9vZGllJTIwZmFzaGlvbnxlbnwwfHx8fDE3ODI4Nzk4MDl8MA&ixlib=rb-4.1.0&q=85",
+    "cargo_pants": "https://images.unsplash.com/photo-1689044611227-3267fabaf76a?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NTN8MHwxfHNlYXJjaHwyfHxjYXJnbyUyMHBhbnRzJTIwc3RyZWV0d2VhciUyMGZhc2hpb24lMjBlZGl0b3JpYWwlMjBsb29rfGVufDB8fHx8MTc4NjcwMTIyNnww&ixlib=rb-4.1.0&q=85",
+    "urban_jacket": "https://images.unsplash.com/photo-1554925051-f668ed70d520?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzV8MHwxfHNlYXJjaHwxfHxzdHJlZXR3ZWFyJTIwZmFzaGlvbiUyMGxvb2tib29rJTIwbW9kZWwlMjB1cmJhbnxlbnwwfHx8fDE3ODU2NDc2MDZ8MA&ixlib=rb-4.1.0&q=85",
+    "lookbook_urban": "https://images.pexels.com/photos/11942948/pexels-photo-11942948.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+  },
+  "instructions_to_main_agent": [
+    "Build a fully interactive e-commerce website for MUNA CLUB with pages: Home, Shop, New Arrivals, Women, Men, Streetwear, Collections, Product Detail, About, Contact, Cart, Checkout, Wishlist, Search, Account.",
+    "Ensure all interactive components and buttons have data-testid attributes.",
+    "Implement state persistence for Cart, Wishlist, User Accounts, Orders, and Promo codes.",
+    "Never use fully transparent header bars without blur and background fill.",
+    "Keep typography sharp and modern with tight tracking on hero headers."
+  ]
+}
